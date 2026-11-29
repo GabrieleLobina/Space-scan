@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28 14:44 UTC",
+  "updated": "2026-11-29 14:45 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -55,21 +55,9 @@
   ],
   "launches": [
     {
-      "name": "Falcon 9 Block 5 | USSF-380",
-      "vehicle": "Falcon 9 Block 5",
-      "date": "2026-11-29T04:39:03Z",
-      "window": null,
-      "precision": "datetime",
-      "status": "scheduled",
-      "site": "Space Launch Complex 4E",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/b0d27def-0a88-44c3-a947-1fd5b8503e2c/",
-      "provider": "Launch Library 2",
-      "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c"
-    },
-    {
       "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
       "vehicle": "Falcon 9 Block 5",
-      "date": "2026-11-29T15:47:00Z",
+      "date": "2026-11-29T15:47:23Z",
       "window": null,
       "precision": "datetime",
       "status": "scheduled",
@@ -77,6 +65,18 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/d74afbc7-0de5-491c-be05-4e9c31f736ac/",
       "provider": "Launch Library 2",
       "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac"
+    },
+    {
+      "name": "Falcon 9 Block 5 | USSF-380",
+      "vehicle": "Falcon 9 Block 5",
+      "date": "2026-11-30T02:26:00Z",
+      "window": null,
+      "precision": "datetime",
+      "status": "scheduled",
+      "site": "Space Launch Complex 4E",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/b0d27def-0a88-44c3-a947-1fd5b8503e2c/",
+      "provider": "Launch Library 2",
+      "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c"
     },
     {
       "name": "Falcon 9 Block 5 | NROL-132",
@@ -285,6 +285,18 @@
   ],
   "news": [
     {
+      "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
+      "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
+      "date": "2026-11-28T21:44:33Z",
+      "source": "NASASpaceflight"
+    },
+    {
+      "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+      "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+      "date": "2026-11-28T19:17:04Z",
+      "source": "Spaceflight Now"
+    },
+    {
       "title": "Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network",
       "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
       "date": "2026-11-28T14:05:09Z",
@@ -361,21 +373,21 @@
       "url": "https://www.nasaspaceflight.com/2026/11/ship-42-catch-future/",
       "date": "2026-11-20T19:49:06Z",
       "source": "NASASpaceflight"
-    },
-    {
-      "title": "NASA Honor Awards Ceremony Recognizes Employees at Stennis Space Center",
-      "url": "https://www.nasa.gov/centers-and-facilities/stennis/honor-awards-ceremony-at-stennis/",
-      "date": "2026-11-20T16:27:46Z",
-      "source": "NASA"
-    },
-    {
-      "title": "Live coverage: SpaceX to launch classified payload for the U.S. Space Force",
-      "url": "https://spaceflightnow.com/2026/11/19/live-coverage-spacex-to-launch-classified-payload-for-the-u-s-space-force-2/",
-      "date": "2026-11-19T23:51:47Z",
-      "source": "Spaceflight Now"
     }
   ],
   "changes": [
+    {
+      "date": "2026-11-29",
+      "text": "5 nuove notizie rilevate"
+    },
+    {
+      "date": "2026-11-29",
+      "text": "Lancio aggiornato: Falcon 9 Block 5 | Cygnus CRS-2 NG-25 — 2026-11-29T15:47:23Z"
+    },
+    {
+      "date": "2026-11-29",
+      "text": "Lancio aggiornato: Falcon 9 Block 5 | USSF-380 — 2026-11-30T02:26:00Z"
+    },
     {
       "date": "2026-11-28",
       "text": "3 nuove notizie rilevate"
@@ -483,18 +495,6 @@
     {
       "date": "2026-11-16",
       "text": "Lancio aggiornato: Falcon 9 Block 5 | USSF-317 — 2026-11-19T03:00:00Z"
-    },
-    {
-      "date": "2026-11-15",
-      "text": "3 nuove notizie rilevate"
-    },
-    {
-      "date": "2026-11-14",
-      "text": "3 nuove notizie rilevate"
-    },
-    {
-      "date": "2026-11-14",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | USSF-266 — 2026-11-23T16:04:00Z"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
