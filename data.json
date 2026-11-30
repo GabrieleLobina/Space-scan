@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29 14:45 UTC",
+  "updated": "2026-11-30 17:47 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -54,30 +54,6 @@
     }
   ],
   "launches": [
-    {
-      "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
-      "vehicle": "Falcon 9 Block 5",
-      "date": "2026-11-29T15:47:23Z",
-      "window": null,
-      "precision": "datetime",
-      "status": "scheduled",
-      "site": "Space Launch Complex 40",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/d74afbc7-0de5-491c-be05-4e9c31f736ac/",
-      "provider": "Launch Library 2",
-      "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac"
-    },
-    {
-      "name": "Falcon 9 Block 5 | USSF-380",
-      "vehicle": "Falcon 9 Block 5",
-      "date": "2026-11-30T02:26:00Z",
-      "window": null,
-      "precision": "datetime",
-      "status": "scheduled",
-      "site": "Space Launch Complex 4E",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/b0d27def-0a88-44c3-a947-1fd5b8503e2c/",
-      "provider": "Launch Library 2",
-      "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c"
-    },
     {
       "name": "Falcon 9 Block 5 | NROL-132",
       "vehicle": "Falcon 9 Block 5",
@@ -187,16 +163,40 @@
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7"
     },
     {
-      "name": "Falcon 9 Block 5 | BlueBird 14-16 (Block 2 #9-11)",
+      "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A",
       "vehicle": "Falcon 9 Block 5",
       "date": null,
       "window": "NET 31 Dec 2026, 00:00 UTC",
       "precision": "window",
       "status": "tentative",
-      "site": "Space Launch Complex 40",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/11b218b1-5e40-4b9d-854e-50320299239d/",
+      "site": "Space Launch Complex 4E",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/2d0472b9-463d-49c8-afb1-7925e49a3368/",
       "provider": "Launch Library 2",
-      "id": "11b218b1-5e40-4b9d-854e-50320299239d"
+      "id": "2d0472b9-463d-49c8-afb1-7925e49a3368"
+    },
+    {
+      "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer C",
+      "vehicle": "Falcon 9 Block 5",
+      "date": null,
+      "window": "NET 31 Dec 2026, 00:00 UTC",
+      "precision": "window",
+      "status": "tentative",
+      "site": "Space Launch Complex 4E",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/dca8749f-1552-485a-8061-f1ad79055b8d/",
+      "provider": "Launch Library 2",
+      "id": "dca8749f-1552-485a-8061-f1ad79055b8d"
+    },
+    {
+      "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer D",
+      "vehicle": "Falcon 9 Block 5",
+      "date": null,
+      "window": "NET 31 Dec 2026, 00:00 UTC",
+      "precision": "window",
+      "status": "tentative",
+      "site": "Space Launch Complex 4E",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/a9ee8337-127d-4f17-9e3a-a07999f80099/",
+      "provider": "Launch Library 2",
+      "id": "a9ee8337-127d-4f17-9e3a-a07999f80099"
     }
   ],
   "hardware": [
@@ -285,6 +285,24 @@
   ],
   "news": [
     {
+      "title": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
+      "url": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
+      "date": "2026-11-30T13:04:28Z",
+      "source": "NASASpaceflight"
+    },
+    {
+      "title": "Isar Aerospace Unveils Plans for Reusable Super Heavy Rocket",
+      "url": "https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/",
+      "date": "2026-11-30T11:54:30Z",
+      "source": "European Spaceflight"
+    },
+    {
+      "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+      "date": "Mon, 30 Nov 2026 05:05:00 +0000",
+      "source": "NASA"
+    },
+    {
       "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
       "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
       "date": "2026-11-28T21:44:33Z",
@@ -355,27 +373,13 @@
       "url": "https://spaceflightnow.com/2026/11/23/live-coverage-spacex-to-launch-classified-payload-for-the-u-s-space-force-3/",
       "date": "2026-11-23T22:21:32Z",
       "source": "Spaceflight Now"
-    },
-    {
-      "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the National Reconnaissance Office",
-      "url": "https://spaceflightnow.com/2026/11/21/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-national-reconnaissance-office-3/",
-      "date": "2026-11-21T16:50:51Z",
-      "source": "Spaceflight Now"
-    },
-    {
-      "title": "Incoming House chair threatens SpaceX funding over Ukraine controversy",
-      "url": "https://arstechnica.com/space/2026/11/incoming-house-chair-threatens-spacex-funding-over-ukraine-controversy/",
-      "date": "2026-11-20T22:16:51Z",
-      "source": "Arstechnica"
-    },
-    {
-      "title": "Following Ship 42’s catch, SpaceX looks to the future",
-      "url": "https://www.nasaspaceflight.com/2026/11/ship-42-catch-future/",
-      "date": "2026-11-20T19:49:06Z",
-      "source": "NASASpaceflight"
     }
   ],
   "changes": [
+    {
+      "date": "2026-11-30",
+      "text": "7 nuove notizie rilevate"
+    },
     {
       "date": "2026-11-29",
       "text": "5 nuove notizie rilevate"
@@ -491,10 +495,6 @@
     {
       "date": "2026-11-16",
       "text": "2 nuove notizie rilevate"
-    },
-    {
-      "date": "2026-11-16",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | USSF-317 — 2026-11-19T03:00:00Z"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
