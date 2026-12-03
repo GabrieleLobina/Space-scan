@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 00:43 UTC",
+  "updated": "2026-12-03 05:54 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -91,6 +91,30 @@
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c"
     },
     {
+      "name": "Falcon 9 Block 5 | NROL-53",
+      "vehicle": "Falcon 9 Block 5",
+      "date": null,
+      "window": "NET 10 Dec 2026, 13:50 UTC",
+      "precision": "window",
+      "status": "tentative",
+      "site": "Space Launch Complex 4E",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/",
+      "provider": "Launch Library 2",
+      "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95"
+    },
+    {
+      "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
+      "vehicle": "Falcon 9 Block 5",
+      "date": null,
+      "window": "NET 13 Dec 2026, 00:20 UTC",
+      "precision": "window",
+      "status": "tentative",
+      "site": "Space Launch Complex 4E",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/204d06d4-dc38-4551-9f8b-129db30504c5/",
+      "provider": "Launch Library 2",
+      "id": "204d06d4-dc38-4551-9f8b-129db30504c5"
+    },
+    {
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
       "vehicle": "Falcon 9 Block 5",
       "date": null,
@@ -173,30 +197,6 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/a9ee8337-127d-4f17-9e3a-a07999f80099/",
       "provider": "Launch Library 2",
       "id": "a9ee8337-127d-4f17-9e3a-a07999f80099"
-    },
-    {
-      "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer D",
-      "vehicle": "Falcon 9 Block 5",
-      "date": null,
-      "window": "NET 31 Dec 2026, 00:00 UTC",
-      "precision": "window",
-      "status": "tentative",
-      "site": "Space Launch Complex 4E",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/4541ce85-0e38-42ac-a9a0-20474bb5f2cd/",
-      "provider": "Launch Library 2",
-      "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd"
-    },
-    {
-      "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
-      "vehicle": "Falcon 9 Block 5",
-      "date": null,
-      "window": "NET 31 Dec 2026, 00:00 UTC",
-      "precision": "window",
-      "status": "tentative",
-      "site": "Space Launch Complex 4E",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/c5783e2b-d458-4b99-9936-4043c236190b/",
-      "provider": "Launch Library 2",
-      "id": "c5783e2b-d458-4b99-9936-4043c236190b"
     }
   ],
   "hardware": [
@@ -309,12 +309,6 @@
       "source": "European Spaceflight"
     },
     {
-      "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
-      "date": "Mon, 30 Nov 2026 05:05:00 +0000",
-      "source": "NASA"
-    },
-    {
       "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
       "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
       "date": "2026-11-28T21:44:33Z",
@@ -373,9 +367,19 @@
       "url": "https://www.nasaspaceflight.com/2026/11/northrop-sixth-f9-cygnus-antares-waits/",
       "date": "2026-11-23T23:28:00Z",
       "source": "NASASpaceflight"
+    },
+    {
+      "title": "Live coverage: SpaceX to launch classified payload for the U.S. Space Force",
+      "url": "https://spaceflightnow.com/2026/11/23/live-coverage-spacex-to-launch-classified-payload-for-the-u-s-space-force-3/",
+      "date": "2026-11-23T22:21:32Z",
+      "source": "Spaceflight Now"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-03",
+      "text": "1 nuove notizie rilevate"
+    },
     {
       "date": "2026-12-02",
       "text": "6 nuove notizie rilevate"
@@ -491,10 +495,6 @@
     {
       "date": "2026-11-19",
       "text": "Lancio aggiornato: Falcon 9 Block 5 | USSF-317 — 2026-11-20T04:32:55Z"
-    },
-    {
-      "date": "2026-11-18",
-      "text": "2 nuove notizie rilevate"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
