@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 06:35 UTC",
+  "updated": "2026-12-05 14:54 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -55,21 +55,9 @@
   ],
   "launches": [
     {
-      "name": "Falcon 9 Block 5 | CHORUS",
-      "vehicle": "Falcon 9 Block 5",
-      "date": "2026-12-04T12:55:00Z",
-      "window": null,
-      "precision": "datetime",
-      "status": "scheduled",
-      "site": "Space Launch Complex 40",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/",
-      "provider": "Launch Library 2",
-      "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab"
-    },
-    {
       "name": "Falcon 9 Block 5 | NROL-132",
       "vehicle": "Falcon 9 Block 5",
-      "date": "2026-12-04T20:02:00Z",
+      "date": "2026-12-05T19:48:00Z",
       "window": null,
       "precision": "datetime",
       "status": "scheduled",
@@ -81,7 +69,7 @@
     {
       "name": "Falcon 9 Block 5 | OneWeb 21",
       "vehicle": "Falcon 9 Block 5",
-      "date": "2026-12-06T15:54:00Z",
+      "date": "2026-12-07T15:50:00Z",
       "window": null,
       "precision": "datetime",
       "status": "scheduled",
@@ -197,6 +185,18 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/dca8749f-1552-485a-8061-f1ad79055b8d/",
       "provider": "Launch Library 2",
       "id": "dca8749f-1552-485a-8061-f1ad79055b8d"
+    },
+    {
+      "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer D",
+      "vehicle": "Falcon 9 Block 5",
+      "date": null,
+      "window": "NET 31 Dec 2026, 00:00 UTC",
+      "precision": "window",
+      "status": "tentative",
+      "site": "Space Launch Complex 4E",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/a9ee8337-127d-4f17-9e3a-a07999f80099/",
+      "provider": "Launch Library 2",
+      "id": "a9ee8337-127d-4f17-9e3a-a07999f80099"
     }
   ],
   "hardware": [
@@ -285,6 +285,36 @@
   ],
   "news": [
     {
+      "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
+      "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
+      "date": "2026-12-04T21:48:47Z",
+      "source": "Spaceflight Now"
+    },
+    {
+      "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
+      "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+      "date": "2026-12-04T21:08:03Z",
+      "source": "NASASpaceflight"
+    },
+    {
+      "title": "Artemis III Crew Inspects Orion",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "date": "2026-12-04T17:19:39Z",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "date": "Fri, 04 Dec 2026 15:22:27 +0000",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "date": "2026-12-04T15:01:22Z",
+      "source": "NASA"
+    },
+    {
       "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
       "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
       "date": "2026-12-04T01:38:38Z",
@@ -343,39 +373,21 @@
       "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
       "date": "2026-11-28T14:05:09Z",
       "source": "Spaceflight Now"
-    },
-    {
-      "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-      "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
-      "date": "2026-11-27T15:01:00Z",
-      "source": "NASA"
-    },
-    {
-      "title": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040",
-      "url": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
-      "date": "2026-11-26T22:40:55Z",
-      "source": "NASASpaceflight"
-    },
-    {
-      "title": "FCC green lights SpaceX’s plan to launch 1 million ‘Starmind’ data center satellites",
-      "url": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/",
-      "date": "2026-11-26T01:27:58Z",
-      "source": "Spaceflight Now"
-    },
-    {
-      "title": "The FCC has authorized SpaceX to deploy 1 million satellites",
-      "url": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
-      "date": "2026-11-25T18:22:38Z",
-      "source": "Arstechnica"
-    },
-    {
-      "title": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions",
-      "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-112426/",
-      "date": "2026-11-25T01:06:02Z",
-      "source": "NASASpaceflight"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-05",
+      "text": "5 nuove notizie rilevate"
+    },
+    {
+      "date": "2026-12-05",
+      "text": "Lancio aggiornato: Falcon 9 Block 5 | NROL-132 — 2026-12-05T19:48:00Z"
+    },
+    {
+      "date": "2026-12-05",
+      "text": "Lancio aggiornato: Falcon 9 Block 5 | OneWeb 21 — 2026-12-07T15:50:00Z"
+    },
     {
       "date": "2026-12-04",
       "text": "3 nuove notizie rilevate"
@@ -483,18 +495,6 @@
     {
       "date": "2026-11-21",
       "text": "Lancio aggiornato: Falcon 9 Block 5 | NROL-195 — NET 31 Dec 2026, 00:00 UTC"
-    },
-    {
-      "date": "2026-11-21",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | OneWeb 21 — NET 31 Dec 2026, 00:00 UTC"
-    },
-    {
-      "date": "2026-11-21",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | Starlink Group 15-21 — NET 31 Dec 2026, 00:00 UTC"
-    },
-    {
-      "date": "2026-11-20",
-      "text": "4 nuove notizie rilevate"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
