@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 14:54 UTC",
+  "updated": "2026-12-06 14:53 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -54,18 +54,6 @@
     }
   ],
   "launches": [
-    {
-      "name": "Falcon 9 Block 5 | NROL-132",
-      "vehicle": "Falcon 9 Block 5",
-      "date": "2026-12-05T19:48:00Z",
-      "window": null,
-      "precision": "datetime",
-      "status": "scheduled",
-      "site": "Space Launch Complex 4E",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/",
-      "provider": "Launch Library 2",
-      "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f"
-    },
     {
       "name": "Falcon 9 Block 5 | OneWeb 21",
       "vehicle": "Falcon 9 Block 5",
@@ -197,6 +185,18 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/a9ee8337-127d-4f17-9e3a-a07999f80099/",
       "provider": "Launch Library 2",
       "id": "a9ee8337-127d-4f17-9e3a-a07999f80099"
+    },
+    {
+      "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer D",
+      "vehicle": "Falcon 9 Block 5",
+      "date": null,
+      "window": "NET 31 Dec 2026, 00:00 UTC",
+      "precision": "window",
+      "status": "tentative",
+      "site": "Space Launch Complex 4E",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/4541ce85-0e38-42ac-a9a0-20474bb5f2cd/",
+      "provider": "Launch Library 2",
+      "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd"
     }
   ],
   "hardware": [
@@ -285,6 +285,12 @@
   ],
   "news": [
     {
+      "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
+      "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+      "date": "2026-12-05T18:44:12Z",
+      "source": "Spaceflight Now"
+    },
+    {
       "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
       "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
       "date": "2026-12-04T21:48:47Z",
@@ -300,12 +306,6 @@
       "title": "Artemis III Crew Inspects Orion",
       "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
       "date": "2026-12-04T17:19:39Z",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA, Italy to Provide Update on Moon Base Plans",
-      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-      "date": "Fri, 04 Dec 2026 15:22:27 +0000",
       "source": "NASA"
     },
     {
@@ -376,6 +376,10 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "6 nuove notizie rilevate"
+    },
     {
       "date": "2026-12-05",
       "text": "5 nuove notizie rilevate"
@@ -491,10 +495,6 @@
     {
       "date": "2026-11-21",
       "text": "Lancio aggiornato: Falcon 9 Block 5 | Cygnus CRS-2 NG-25 — 2026-11-29T15:50:00Z"
-    },
-    {
-      "date": "2026-11-21",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | NROL-195 — NET 31 Dec 2026, 00:00 UTC"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
