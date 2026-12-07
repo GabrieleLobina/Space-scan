@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 14:53 UTC",
+  "updated": "2026-12-07 17:53 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -54,18 +54,6 @@
     }
   ],
   "launches": [
-    {
-      "name": "Falcon 9 Block 5 | OneWeb 21",
-      "vehicle": "Falcon 9 Block 5",
-      "date": "2026-12-07T15:50:00Z",
-      "window": null,
-      "precision": "datetime",
-      "status": "scheduled",
-      "site": "Space Launch Complex 4E",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/",
-      "provider": "Launch Library 2",
-      "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c"
-    },
     {
       "name": "Falcon 9 Block 5 | NROL-53",
       "vehicle": "Falcon 9 Block 5",
@@ -197,6 +185,18 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/4541ce85-0e38-42ac-a9a0-20474bb5f2cd/",
       "provider": "Launch Library 2",
       "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd"
+    },
+    {
+      "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
+      "vehicle": "Falcon 9 Block 5",
+      "date": null,
+      "window": "NET 31 Dec 2026, 00:00 UTC",
+      "precision": "window",
+      "status": "tentative",
+      "site": "Space Launch Complex 4E",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/c5783e2b-d458-4b99-9936-4043c236190b/",
+      "provider": "Launch Library 2",
+      "id": "c5783e2b-d458-4b99-9936-4043c236190b"
     }
   ],
   "hardware": [
@@ -285,6 +285,18 @@
   ],
   "news": [
     {
+      "title": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+      "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+      "date": "2026-12-07T15:08:07Z",
+      "source": "Spaceflight Now"
+    },
+    {
+      "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+      "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
+      "date": "2026-12-07T13:20:40Z",
+      "source": "Arstechnica"
+    },
+    {
       "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
       "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
       "date": "2026-12-05T18:44:12Z",
@@ -306,6 +318,12 @@
       "title": "Artemis III Crew Inspects Orion",
       "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
       "date": "2026-12-04T17:19:39Z",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "date": "Fri, 04 Dec 2026 15:22:27 +0000",
       "source": "NASA"
     },
     {
@@ -355,27 +373,13 @@
       "url": "https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/",
       "date": "2026-11-30T11:54:30Z",
       "source": "European Spaceflight"
-    },
-    {
-      "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
-      "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
-      "date": "2026-11-28T21:44:33Z",
-      "source": "NASASpaceflight"
-    },
-    {
-      "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
-      "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
-      "date": "2026-11-28T19:17:04Z",
-      "source": "Spaceflight Now"
-    },
-    {
-      "title": "Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network",
-      "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
-      "date": "2026-11-28T14:05:09Z",
-      "source": "Spaceflight Now"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-07",
+      "text": "7 nuove notizie rilevate"
+    },
     {
       "date": "2026-12-06",
       "text": "6 nuove notizie rilevate"
@@ -491,10 +495,6 @@
     {
       "date": "2026-11-21",
       "text": "Lancio aggiornato: Falcon 9 Block 5 | USSF-380 — 2026-11-29T04:39:00Z"
-    },
-    {
-      "date": "2026-11-21",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | Cygnus CRS-2 NG-25 — 2026-11-29T15:50:00Z"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
