@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07 17:53 UTC",
+  "updated": "2026-12-08 17:27 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -67,16 +67,40 @@
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95"
     },
     {
-      "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
+      "name": "Falcon 9 Block 5 | USSF-321",
       "vehicle": "Falcon 9 Block 5",
-      "date": null,
-      "window": "NET 13 Dec 2026, 00:20 UTC",
-      "precision": "window",
-      "status": "tentative",
+      "date": "2026-12-13T00:20:00Z",
+      "window": null,
+      "precision": "datetime",
+      "status": "scheduled",
       "site": "Space Launch Complex 4E",
       "source": "https://ll.thespacedevs.com/2.2.0/launch/204d06d4-dc38-4551-9f8b-129db30504c5/",
       "provider": "Launch Library 2",
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5"
+    },
+    {
+      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+      "vehicle": "Falcon 9 Block 5",
+      "date": null,
+      "window": "NET 16 Dec 2026, 02:35 UTC",
+      "precision": "window",
+      "status": "tentative",
+      "site": "Space Launch Complex 4E",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/05ffd064-8ad7-417e-a36c-905f046c602f/",
+      "provider": "Launch Library 2",
+      "id": "05ffd064-8ad7-417e-a36c-905f046c602f"
+    },
+    {
+      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+      "vehicle": "Falcon 9 Block 5",
+      "date": "2026-12-18T21:14:00Z",
+      "window": null,
+      "precision": "datetime",
+      "status": "scheduled",
+      "site": "Space Launch Complex 4E",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
+      "provider": "Launch Library 2",
+      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7"
     },
     {
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
@@ -113,18 +137,6 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
       "provider": "Launch Library 2",
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49"
-    },
-    {
-      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "vehicle": "Falcon 9 Block 5",
-      "date": null,
-      "window": "NET 31 Dec 2026, 00:00 UTC",
-      "precision": "window",
-      "status": "tentative",
-      "site": "Space Launch Complex 4E",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
-      "provider": "Launch Library 2",
-      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7"
     },
     {
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
@@ -185,18 +197,6 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/4541ce85-0e38-42ac-a9a0-20474bb5f2cd/",
       "provider": "Launch Library 2",
       "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd"
-    },
-    {
-      "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
-      "vehicle": "Falcon 9 Block 5",
-      "date": null,
-      "window": "NET 31 Dec 2026, 00:00 UTC",
-      "precision": "window",
-      "status": "tentative",
-      "site": "Space Launch Complex 4E",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/c5783e2b-d458-4b99-9936-4043c236190b/",
-      "provider": "Launch Library 2",
-      "id": "c5783e2b-d458-4b99-9936-4043c236190b"
     }
   ],
   "hardware": [
@@ -285,6 +285,12 @@
   ],
   "news": [
     {
+      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+      "date": "2026-12-07T20:36:30Z",
+      "source": "NASA"
+    },
+    {
       "title": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
       "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
       "date": "2026-12-07T15:08:07Z",
@@ -318,12 +324,6 @@
       "title": "Artemis III Crew Inspects Orion",
       "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
       "date": "2026-12-04T17:19:39Z",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA, Italy to Provide Update on Moon Base Plans",
-      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-      "date": "Fri, 04 Dec 2026 15:22:27 +0000",
       "source": "NASA"
     },
     {
@@ -376,6 +376,18 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-08",
+      "text": "4 nuove notizie rilevate"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Lancio aggiornato: Falcon 9 Block 5 | USSF-321 — 2026-12-13T00:20:00Z"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Lancio aggiornato: Falcon 9 Block 5 | Starlink Group 15-21 — 2026-12-18T21:14:00Z"
+    },
     {
       "date": "2026-12-07",
       "text": "7 nuove notizie rilevate"
@@ -483,18 +495,6 @@
     {
       "date": "2026-11-21",
       "text": "6 nuove notizie rilevate"
-    },
-    {
-      "date": "2026-11-21",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | NROL-136 — 2026-11-22T12:16:00Z"
-    },
-    {
-      "date": "2026-11-21",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | USSF-266 — 2026-11-24T15:55:00Z"
-    },
-    {
-      "date": "2026-11-21",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | USSF-380 — 2026-11-29T04:39:00Z"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
