@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 17:27 UTC",
+  "updated": "2026-12-09 19:41 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -57,7 +57,7 @@
     {
       "name": "Falcon 9 Block 5 | NROL-53",
       "vehicle": "Falcon 9 Block 5",
-      "date": "2026-12-10T14:01:00Z",
+      "date": "2026-12-10T14:00:00Z",
       "window": null,
       "precision": "datetime",
       "status": "scheduled",
@@ -101,6 +101,18 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
       "provider": "Launch Library 2",
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7"
+    },
+    {
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "vehicle": "Falcon 9 Block 5",
+      "date": "2026-12-21T20:30:00Z",
+      "window": null,
+      "precision": "datetime",
+      "status": "scheduled",
+      "site": "Space Launch Complex 4E",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/",
+      "provider": "Launch Library 2",
+      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc"
     },
     {
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
@@ -185,18 +197,6 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/a9ee8337-127d-4f17-9e3a-a07999f80099/",
       "provider": "Launch Library 2",
       "id": "a9ee8337-127d-4f17-9e3a-a07999f80099"
-    },
-    {
-      "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer D",
-      "vehicle": "Falcon 9 Block 5",
-      "date": null,
-      "window": "NET 31 Dec 2026, 00:00 UTC",
-      "precision": "window",
-      "status": "tentative",
-      "site": "Space Launch Complex 4E",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/4541ce85-0e38-42ac-a9a0-20474bb5f2cd/",
-      "provider": "Launch Library 2",
-      "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd"
     }
   ],
   "hardware": [
@@ -285,6 +285,24 @@
   ],
   "news": [
     {
+      "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+      "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+      "date": "Wed, 09 Dec 2026 17:33:54 +0000",
+      "source": "NASA"
+    },
+    {
+      "title": "House and Senate Committees Release New NASA Authorization Bill",
+      "url": "https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/",
+      "date": "2026-12-09T04:31:48Z",
+      "source": "SpacePolicyOnline.com"
+    },
+    {
+      "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+      "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+      "date": "2026-12-08T19:55:38Z",
+      "source": "NASASpaceflight"
+    },
+    {
       "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
       "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
       "date": "2026-12-07T20:36:30Z",
@@ -349,33 +367,17 @@
       "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
       "date": "2026-12-03T17:00:00Z",
       "source": "NASA"
-    },
-    {
-      "title": "Starship V3 build and test timelines point toward rapid cadence",
-      "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-      "date": "2026-12-01T15:44:49Z",
-      "source": "NASASpaceflight"
-    },
-    {
-      "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
-      "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
-      "date": "2026-11-30T21:17:30Z",
-      "source": "NASASpaceflight"
-    },
-    {
-      "title": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
-      "url": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
-      "date": "2026-11-30T13:04:28Z",
-      "source": "NASASpaceflight"
-    },
-    {
-      "title": "Isar Aerospace Unveils Plans for Reusable Super Heavy Rocket",
-      "url": "https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/",
-      "date": "2026-11-30T11:54:30Z",
-      "source": "European Spaceflight"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-09",
+      "text": "3 nuove notizie rilevate"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Lancio aggiornato: Falcon 9 Block 5 | NROL-53 — 2026-12-10T14:00:00Z"
+    },
     {
       "date": "2026-12-08",
       "text": "4 nuove notizie rilevate"
@@ -487,14 +489,6 @@
     {
       "date": "2026-11-23",
       "text": "4 nuove notizie rilevate"
-    },
-    {
-      "date": "2026-11-22",
-      "text": "6 nuove notizie rilevate"
-    },
-    {
-      "date": "2026-11-21",
-      "text": "6 nuove notizie rilevate"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
