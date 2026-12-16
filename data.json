@@ -39,11 +39,18 @@
       "source": "https://www.spacex.com/launches/starship-flight-14"
     },
     {
-      "date": "2026 Q4 · TBD",
+      "date": "2026-11-13",
       "title": "Starship Flight 15",
-      "description": "Finestra indicativa, senza orario ufficiale confermato.",
+      "description": "Volo di prova effettuato il 13 novembre 2026 a Starbase.",
+      "status": "completed",
+      "source": "https://www.spacex.com/launches/starship-flight-15"
+    },
+    {
+      "date": "20 dic 2026 · 22:00–23:15 CET",
+      "title": "Starship Flight 16",
+      "description": "Finestra prevista da SpaceX; orario esatto del decollo non confermato.",
       "status": "tentative",
-      "source": "https://padzero.space/launches/"
+      "source": "https://www.spacex.com/launches/starship-flight-16"
     },
     {
       "date": "2027",
@@ -93,10 +100,10 @@
     {
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
       "vehicle": "Starship V3",
-      "date": "2026-12-20T21:00:00Z",
-      "window": null,
-      "precision": "datetime",
-      "status": "scheduled",
+      "date": null,
+      "window": "20 Dec 2026, 21:00–22:15 UTC",
+      "precision": "window",
+      "status": "tentative",
       "site": "Orbital Launch Pad 2",
       "source": "https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
       "provider": "Launch Library 2",
@@ -230,29 +237,25 @@
       "id": "starship",
       "program": "SpaceX",
       "name": "Starship / Super Heavy",
-      "stage": "Flight 15: preparazione e test",
-      "detail": "Tracker di terze parti riporta B22 e Ship 42 come candidati per Flight 15; l'assegnazione e lo stato vanno considerati non ufficiali.",
+      "stage": "Flight 16: finestra prevista",
+      "detail": "Flight 15 ha volato il 13 novembre 2026. Per Flight 16 SpaceX indica una finestra di lancio, non un orario esatto.",
       "milestones": [
         {
           "label": "Flight 14 completato",
           "done": true
         },
         {
-          "label": "B22: static fire segnalato",
+          "label": "Flight 15 effettuato",
           "done": true
         },
         {
-          "label": "Ship 42: static fire segnalato",
-          "done": true
-        },
-        {
-          "label": "Flight 15",
+          "label": "Flight 16: finestra prevista",
           "done": false
         }
       ],
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_on_the_image_20250111100520.jpg",
       "imageSource": "https://ll.thespacedevs.com/2.3.0/launcher_configurations/?format=api&limit=10&manufacturer__name=SpaceX&ordering=-successful_launches",
-      "source": "https://www.spacex.com/content",
+      "source": "https://www.spacex.com/launches/starship-flight-16",
       "imageCredit": "SpaceX / Launch Library 2",
       "imageCaption": "Starship sulla rampa durante il wet dress rehearsal di Flight 7 (2025). Foto: SpaceX, via Launch Library 2. Immagine storica, non Flight 15."
     },
@@ -382,7 +385,7 @@
     },
     {
       "date": "2026-12-16",
-      "text": "Lancio aggiornato: Starship | Starlink Group 31-3 (Starship Flight 16) — 2026-12-20T21:00:00Z"
+      "text": "Lancio aggiornato: Starship | Starlink Group 31-3 (Starship Flight 16) — 20 Dec 2026, 21:00–22:15 UTC (finestra, non orario esatto)"
     },
     {
       "date": "2026-12-14",

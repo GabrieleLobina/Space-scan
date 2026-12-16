@@ -12,6 +12,7 @@ DATA = ROOT / "data.json"
 LAUNCH_API = "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=50&mode=detailed"
 KEYWORDS = ("artemis", "spacex", "starship", "super heavy", "falcon 9", "falcon heavy", "orion", "sls")
 UTC = dt.timezone.utc
+FLIGHT_16_ID = "82873f6f-dc68-46bd-a3cb-456a3871ed27"
 
 
 def fetch(url):
@@ -48,6 +49,22 @@ def normalize_launch(item):
     # Launch Library NET is a 'no earlier than' estimate, not necessarily a confirmed launch time.
     # Only show countdowns for statuses explicitly marked as Go for Launch.
     confirmed = "go for launch" in status_text
+    window_start = parse_iso(item.get("window_start"))
+    window_end = parse_iso(item.get("window_end"))
+    # For Flight 16, the operator announced a window, not a liftoff time.
+    # A Go status does not turn the opening of that window into an exact time.
+    at_window_open = (
+        item.get("id") == FLIGHT_16_ID
+        and net == window_start
+        and window_end is not None
+        and window_end > net
+    )
+    if at_window_open:
+        confirmed = False
+        end_format = "%H:%M UTC" if net.date() == window_end.date() else "%d %b %Y, %H:%M UTC"
+        window = f"{net:%d %b %Y, %H:%M}–{window_end:{end_format}}"
+    else:
+        window = "NET " + net.strftime("%d %b %Y, %H:%M UTC") if not confirmed else None
     pad = item.get("pad") or {}
     site = pad.get("name") or (pad.get("location") or {}).get("name") or ""
     url = item.get("url") or "https://ll.thespacedevs.com/"
@@ -57,7 +74,7 @@ def normalize_launch(item):
         "name": name,
         "vehicle": str(vehicle),
         "date": net.isoformat().replace("+00:00", "Z") if confirmed else None,
-        "window": "NET " + net.strftime("%d %b %Y, %H:%M UTC") if not confirmed else None,
+        "window": window,
         "precision": "datetime" if confirmed else "window",
         "status": "scheduled" if confirmed else "tentative",
         "site": str(site),

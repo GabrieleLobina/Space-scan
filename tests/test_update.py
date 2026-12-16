@@ -24,6 +24,22 @@ class LaunchTests(unittest.TestCase):
         self.assertEqual(launch["precision"], "datetime")
         self.assertEqual(launch["date"], "2026-11-02T10:00:00Z")
 
+    def test_flight_16_go_at_window_open_has_no_countdown(self):
+        item = example()
+        item.update(id=module.FLIGHT_16_ID, net="2026-12-20T21:00:00Z",
+                    window_start="2026-12-20T21:00:00Z", window_end="2026-12-20T22:15:00Z",
+                    net_precision={"name": "Minute"})
+        launch = module.normalize_launch(item)
+        self.assertIsNone(launch["date"])
+        self.assertEqual(launch["precision"], "window")
+        self.assertEqual(launch["window"], "20 Dec 2026, 21:00–22:15 UTC")
+
+    def test_flight_16_confirmed_time_after_window_open_has_countdown(self):
+        item = example()
+        item.update(id=module.FLIGHT_16_ID, net="2026-12-20T21:30:00Z",
+                    window_start="2026-12-20T21:00:00Z", window_end="2026-12-20T22:15:00Z")
+        self.assertEqual(module.normalize_launch(item)["date"], "2026-12-20T21:30:00Z")
+
     def test_net_launch_has_no_countdown(self):
         launch = module.normalize_launch(example("To Be Determined"))
         self.assertEqual(launch["precision"], "window")
