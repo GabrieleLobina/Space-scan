@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14 23:54 UTC",
+  "updated": "2026-12-16 01:44 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -93,10 +93,10 @@
     {
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
       "vehicle": "Starship V3",
-      "date": null,
-      "window": "NET 20 Dec 2026, 21:00 UTC",
-      "precision": "window",
-      "status": "tentative",
+      "date": "2026-12-20T21:00:00Z",
+      "window": null,
+      "precision": "datetime",
+      "status": "scheduled",
       "site": "Orbital Launch Pad 2",
       "source": "https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
       "provider": "Launch Library 2",
@@ -285,6 +285,24 @@
   ],
   "news": [
     {
+      "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
+      "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+      "date": "2026-12-16T00:39:49Z",
+      "source": "Spaceflight Now"
+    },
+    {
+      "title": "So many satellites, so few rockets: 6 ideas to fix the launch crisis",
+      "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+      "date": "2026-12-15T14:55:42Z",
+      "source": "Arstechnica"
+    },
+    {
+      "title": "Kazakhstan Joins the Artemis Accords",
+      "url": "https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords/",
+      "date": "2026-12-14T23:41:13Z",
+      "source": "SpacePolicyOnline.com"
+    },
+    {
       "title": "SpaceX sets next Starship flight for Sunday, with tweaks to catch booster",
       "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
       "date": "2026-12-14T21:28:02Z",
@@ -355,15 +373,17 @@
       "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
       "date": "2026-12-08T19:55:38Z",
       "source": "NASASpaceflight"
-    },
-    {
-      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-      "date": "2026-12-07T20:36:30Z",
-      "source": "NASA"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-16",
+      "text": "3 nuove notizie rilevate"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Lancio aggiornato: Starship | Starlink Group 31-3 (Starship Flight 16) — 2026-12-20T21:00:00Z"
+    },
     {
       "date": "2026-12-14",
       "text": "9 nuove notizie rilevate"
@@ -475,14 +495,6 @@
     {
       "date": "2026-12-03",
       "text": "1 nuove notizie rilevate"
-    },
-    {
-      "date": "2026-12-02",
-      "text": "6 nuove notizie rilevate"
-    },
-    {
-      "date": "2026-12-02",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | NROL-132 — 2026-12-04T20:02:00Z"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
