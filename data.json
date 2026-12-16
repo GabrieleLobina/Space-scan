@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 13:34 UTC",
+  "updated": "2026-12-16 16:29 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -64,7 +64,7 @@
     {
       "name": "Falcon 9 Block 5 | USSF-491",
       "vehicle": "Falcon 9 Block 5",
-      "date": "2026-12-17T02:21:00Z",
+      "date": "2026-12-17T02:25:37Z",
       "window": null,
       "precision": "datetime",
       "status": "scheduled",
@@ -381,6 +381,10 @@
   "changes": [
     {
       "date": "2026-12-16",
+      "text": "Lancio aggiornato: Falcon 9 Block 5 | USSF-491 — 2026-12-17T02:25:37Z"
+    },
+    {
+      "date": "2026-12-16",
       "text": "3 nuove notizie rilevate"
     },
     {
@@ -494,10 +498,6 @@
     {
       "date": "2026-12-04",
       "text": "Lancio aggiornato: Falcon 9 Block 5 | NROL-53 — 2026-12-10T14:01:00Z"
-    },
-    {
-      "date": "2026-12-03",
-      "text": "1 nuove notizie rilevate"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
