@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 16:29 UTC",
+  "updated": "2026-12-17 12:05 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -61,18 +61,6 @@
     }
   ],
   "launches": [
-    {
-      "name": "Falcon 9 Block 5 | USSF-491",
-      "vehicle": "Falcon 9 Block 5",
-      "date": "2026-12-17T02:25:37Z",
-      "window": null,
-      "precision": "datetime",
-      "status": "scheduled",
-      "site": "Space Launch Complex 4E",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/05ffd064-8ad7-417e-a36c-905f046c602f/",
-      "provider": "Launch Library 2",
-      "id": "05ffd064-8ad7-417e-a36c-905f046c602f"
-    },
     {
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
       "vehicle": "Falcon 9 Block 5",
@@ -204,6 +192,18 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/4c78e865-8f03-4f47-a081-b507da270d19/",
       "provider": "Launch Library 2",
       "id": "4c78e865-8f03-4f47-a081-b507da270d19"
+    },
+    {
+      "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+      "vehicle": "Falcon 9 Block 5",
+      "date": null,
+      "window": "NET 31 Jan 2027, 00:00 UTC",
+      "precision": "window",
+      "status": "tentative",
+      "site": "Unknown Pad",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/",
+      "provider": "Launch Library 2",
+      "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee"
     }
   ],
   "hardware": [
@@ -370,12 +370,6 @@
       "url": "https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/",
       "date": "2026-12-09T04:31:48Z",
       "source": "SpacePolicyOnline.com"
-    },
-    {
-      "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-      "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-      "date": "2026-12-08T19:55:38Z",
-      "source": "NASASpaceflight"
     }
   ],
   "changes": [
