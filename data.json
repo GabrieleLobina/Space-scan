@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 12:05 UTC",
+  "updated": "2026-12-18 11:46 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -76,7 +76,7 @@
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
       "vehicle": "Falcon 9 Block 5",
-      "date": "2026-12-19T16:35:00Z",
+      "date": "2026-12-20T20:45:00Z",
       "window": null,
       "precision": "datetime",
       "status": "scheduled",
@@ -288,6 +288,18 @@
   ],
   "news": [
     {
+      "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+      "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+      "date": "2026-12-18T02:17:01Z",
+      "source": "Spaceflight Now"
+    },
+    {
+      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+      "date": "2026-12-17T23:11:51Z",
+      "source": "NASA"
+    },
+    {
       "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
       "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
       "date": "2026-12-16T00:39:49Z",
@@ -364,15 +376,17 @@
       "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
       "date": "2026-12-09T19:47:42Z",
       "source": "NASA"
-    },
-    {
-      "title": "House and Senate Committees Release New NASA Authorization Bill",
-      "url": "https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/",
-      "date": "2026-12-09T04:31:48Z",
-      "source": "SpacePolicyOnline.com"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-18",
+      "text": "2 nuove notizie rilevate"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Lancio aggiornato: Falcon 9 Block 5 | Starlink Group 15-21 — 2026-12-20T20:45:00Z"
+    },
     {
       "date": "2026-12-16",
       "text": "Lancio aggiornato: Falcon 9 Block 5 | USSF-491 — 2026-12-17T02:25:37Z"
@@ -484,14 +498,6 @@
     {
       "date": "2026-12-04",
       "text": "3 nuove notizie rilevate"
-    },
-    {
-      "date": "2026-12-04",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | OneWeb 21 — 2026-12-06T15:54:00Z"
-    },
-    {
-      "date": "2026-12-04",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | NROL-53 — 2026-12-10T14:01:00Z"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
