@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 11:23 UTC",
+  "updated": "2026-12-21 13:49 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -62,9 +62,21 @@
   ],
   "launches": [
     {
+      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+      "vehicle": "Starship V3",
+      "date": "2026-12-21T21:01:35Z",
+      "window": null,
+      "precision": "datetime",
+      "status": "scheduled",
+      "site": "Orbital Launch Pad 2",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
+      "provider": "Launch Library 2",
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27"
+    },
+    {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
       "vehicle": "Falcon 9 Block 5",
-      "date": "2026-12-20T20:59:29Z",
+      "date": "2026-12-23T20:02:00Z",
       "window": null,
       "precision": "datetime",
       "status": "scheduled",
@@ -72,30 +84,6 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
       "provider": "Launch Library 2",
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7"
-    },
-    {
-      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "vehicle": "Starship V3",
-      "date": null,
-      "window": "20 Dec 2026, 21:00–22:15 UTC",
-      "precision": "window",
-      "status": "tentative",
-      "site": "Orbital Launch Pad 2",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
-      "provider": "Launch Library 2",
-      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27"
-    },
-    {
-      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-      "vehicle": "Falcon 9 Block 5",
-      "date": "2026-12-23T20:02:00Z",
-      "window": null,
-      "precision": "datetime",
-      "status": "scheduled",
-      "site": "Space Launch Complex 4E",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/",
-      "provider": "Launch Library 2",
-      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc"
     },
     {
       "name": "Falcon 9 Block 5 | USSF-494",
@@ -108,6 +96,18 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/0825dab9-0f0f-4855-818e-3e88038d5799/",
       "provider": "Launch Library 2",
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799"
+    },
+    {
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "vehicle": "Falcon 9 Block 5",
+      "date": "2026-12-30T18:21:00Z",
+      "window": null,
+      "precision": "datetime",
+      "status": "scheduled",
+      "site": "Space Launch Complex 4E",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/",
+      "provider": "Launch Library 2",
+      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc"
     },
     {
       "name": "Falcon 9 Block 5 | NROL-195",
@@ -288,6 +288,12 @@
   ],
   "news": [
     {
+      "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
+      "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+      "date": "2026-12-20T14:24:25Z",
+      "source": "Spaceflight Now"
+    },
+    {
       "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
       "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
       "date": "2026-12-20T04:17:49Z",
@@ -370,15 +376,25 @@
       "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
       "date": "2026-12-13T16:59:26Z",
       "source": "NASA"
-    },
-    {
-      "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
-      "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
-      "date": "2026-12-13T13:23:52Z",
-      "source": "NASASpaceflight"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-21",
+      "text": "2 nuove notizie rilevate"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Lancio aggiornato: Starship | Starlink Group 31-3 (Starship Flight 16) — 2026-12-21T21:01:35Z"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Lancio aggiornato: Falcon 9 Block 5 | Starlink Group 15-21 — 2026-12-23T20:02:00Z"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Lancio aggiornato: Falcon 9 Block 5 | Starlink Group 15-19 — 2026-12-30T18:21:00Z"
+    },
     {
       "date": "2026-12-20",
       "text": "1 nuove notizie rilevate"
@@ -482,22 +498,6 @@
     {
       "date": "2026-12-09",
       "text": "Lancio aggiornato: Falcon 9 Block 5 | NROL-53 — 2026-12-10T14:00:00Z"
-    },
-    {
-      "date": "2026-12-08",
-      "text": "4 nuove notizie rilevate"
-    },
-    {
-      "date": "2026-12-08",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | USSF-321 — 2026-12-13T00:20:00Z"
-    },
-    {
-      "date": "2026-12-08",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | Starlink Group 15-21 — 2026-12-18T21:14:00Z"
-    },
-    {
-      "date": "2026-12-07",
-      "text": "7 nuove notizie rilevate"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
