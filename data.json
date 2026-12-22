@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 13:49 UTC",
+  "updated": "2026-12-22 13:11 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -61,18 +61,6 @@
     }
   ],
   "launches": [
-    {
-      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "vehicle": "Starship V3",
-      "date": "2026-12-21T21:01:35Z",
-      "window": null,
-      "precision": "datetime",
-      "status": "scheduled",
-      "site": "Orbital Launch Pad 2",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
-      "provider": "Launch Library 2",
-      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27"
-    },
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
       "vehicle": "Falcon 9 Block 5",
@@ -204,6 +192,18 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/edede59d-b2c5-4596-8f5a-78230d7aca4b/",
       "provider": "Launch Library 2",
       "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b"
+    },
+    {
+      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer G",
+      "vehicle": "Falcon 9 Block 5",
+      "date": null,
+      "window": "NET 28 Feb 2027, 00:00 UTC",
+      "precision": "window",
+      "status": "tentative",
+      "site": "Space Launch Complex 4E",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/3624047e-9891-420b-820f-7db4a7570383/",
+      "provider": "Launch Library 2",
+      "id": "3624047e-9891-420b-820f-7db4a7570383"
     }
   ],
   "hardware": [
@@ -288,6 +288,36 @@
   ],
   "news": [
     {
+      "title": "Starship Flight 16 Lifts Off, Booster Returns for a Catch",
+      "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/",
+      "date": "2026-12-21T22:43:02Z",
+      "source": "SpacePolicyOnline.com"
+    },
+    {
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+      "date": "Mon, 21 Dec 2026 22:06:50 +0000",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+      "date": "2026-12-21T21:27:20Z",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA Looks Ahead to Moon Base Mission Control ",
+      "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+      "date": "Mon, 21 Dec 2026 21:05:16 +0000",
+      "source": "NASA"
+    },
+    {
+      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+      "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+      "date": "2026-12-21T19:56:24Z",
+      "source": "NASA"
+    },
+    {
       "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
       "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
       "date": "2026-12-20T14:24:25Z",
@@ -346,39 +376,13 @@
       "url": "https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords/",
       "date": "2026-12-14T23:41:13Z",
       "source": "SpacePolicyOnline.com"
-    },
-    {
-      "title": "SpaceX sets next Starship flight for Sunday, with tweaks to catch booster",
-      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-      "date": "2026-12-14T21:28:02Z",
-      "source": "Arstechnica"
-    },
-    {
-      "title": "NASA Data to Discovery Challenge",
-      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-      "date": "2026-12-14T14:44:48Z",
-      "source": "NASA"
-    },
-    {
-      "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-      "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-      "date": "2026-12-14T03:15:41Z",
-      "source": "Spaceflight Now"
-    },
-    {
-      "title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
-      "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-      "date": "2026-12-14T01:15:02Z",
-      "source": "Spaceflight Now"
-    },
-    {
-      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-      "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-      "date": "2026-12-13T16:59:26Z",
-      "source": "NASA"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-22",
+      "text": "5 nuove notizie rilevate"
+    },
     {
       "date": "2026-12-21",
       "text": "2 nuove notizie rilevate"
@@ -494,10 +498,6 @@
     {
       "date": "2026-12-09",
       "text": "3 nuove notizie rilevate"
-    },
-    {
-      "date": "2026-12-09",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | NROL-53 — 2026-12-10T14:00:00Z"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
