@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 13:11 UTC",
+  "updated": "2026-12-23 12:52 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -288,6 +288,36 @@
   ],
   "news": [
     {
+      "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
+      "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+      "date": "2026-12-22T23:26:38Z",
+      "source": "Spaceflight Now"
+    },
+    {
+      "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+      "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+      "date": "2026-12-22T22:59:33Z",
+      "source": "NASASpaceflight"
+    },
+    {
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "date": "2026-12-22T22:28:49Z",
+      "source": "NASA"
+    },
+    {
+      "title": "Starship Demonstrates Full Reusability on Flight 16",
+      "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
+      "date": "2026-12-22T21:09:42Z",
+      "source": "SpacePolicyOnline.com"
+    },
+    {
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+      "date": "2026-12-22T20:29:55Z",
+      "source": "NASA"
+    },
+    {
       "title": "Starship Flight 16 Lifts Off, Booster Returns for a Catch",
       "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/",
       "date": "2026-12-21T22:43:02Z",
@@ -346,39 +376,13 @@
       "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/a-lunar-long-baseline-optical-imaging-interferometer-artemis-enabled-stellar-imager-aesi/",
       "date": "2026-12-18T15:16:46Z",
       "source": "NASA"
-    },
-    {
-      "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
-      "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
-      "date": "2026-12-18T02:17:01Z",
-      "source": "Spaceflight Now"
-    },
-    {
-      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
-      "date": "2026-12-17T23:11:51Z",
-      "source": "NASA"
-    },
-    {
-      "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
-      "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-      "date": "2026-12-16T00:39:49Z",
-      "source": "Spaceflight Now"
-    },
-    {
-      "title": "So many satellites, so few rockets: 6 ideas to fix the launch crisis",
-      "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
-      "date": "2026-12-15T14:55:42Z",
-      "source": "Arstechnica"
-    },
-    {
-      "title": "Kazakhstan Joins the Artemis Accords",
-      "url": "https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords/",
-      "date": "2026-12-14T23:41:13Z",
-      "source": "SpacePolicyOnline.com"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-23",
+      "text": "5 nuove notizie rilevate"
+    },
     {
       "date": "2026-12-22",
       "text": "5 nuove notizie rilevate"
@@ -494,10 +498,6 @@
     {
       "date": "2026-12-10",
       "text": "Lancio aggiornato: Falcon 9 Block 5 | Starlink Group 15-19 — NET 22 Dec 2026, 00:00 UTC"
-    },
-    {
-      "date": "2026-12-09",
-      "text": "3 nuove notizie rilevate"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
