@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 12:57 UTC",
+  "updated": "2026-12-25 12:49 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -76,7 +76,7 @@
     {
       "name": "Falcon 9 Block 5 | USSF-494",
       "vehicle": "Falcon 9 Block 5",
-      "date": "2026-12-28T01:48:00Z",
+      "date": "2026-12-30T01:20:00Z",
       "window": null,
       "precision": "datetime",
       "status": "scheduled",
@@ -88,7 +88,7 @@
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-19",
       "vehicle": "Falcon 9 Block 5",
-      "date": "2026-12-30T18:21:00Z",
+      "date": "2027-01-02T17:38:00Z",
       "window": null,
       "precision": "datetime",
       "status": "scheduled",
@@ -96,18 +96,6 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/",
       "provider": "Launch Library 2",
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc"
-    },
-    {
-      "name": "Falcon 9 Block 5 | NROL-195",
-      "vehicle": "Falcon 9 Block 5",
-      "date": null,
-      "window": "NET 03 Jan 2027, 08:50 UTC",
-      "precision": "window",
-      "status": "tentative",
-      "site": "Space Launch Complex 4E",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
-      "provider": "Launch Library 2",
-      "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49"
     },
     {
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
@@ -146,6 +134,18 @@
       "id": "de3d5d91-f115-4a86-b923-203a91a08735"
     },
     {
+      "name": "Falcon 9 Block 5 | NROL-195",
+      "vehicle": "Falcon 9 Block 5",
+      "date": null,
+      "window": "NET 31 Jan 2027, 00:00 UTC",
+      "precision": "window",
+      "status": "tentative",
+      "site": "Space Launch Complex 4E",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
+      "provider": "Launch Library 2",
+      "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49"
+    },
+    {
       "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer C",
       "vehicle": "Falcon 9 Block 5",
       "date": null,
@@ -165,7 +165,7 @@
       "precision": "window",
       "status": "tentative",
       "site": "Space Launch Complex 4E",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/5276b922-e440-466b-9b19-5851a2d67e75/?format=json",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/5276b922-e440-466b-9b19-5851a2d67e75/",
       "provider": "Launch Library 2",
       "id": "5276b922-e440-466b-9b19-5851a2d67e75"
     },
@@ -177,7 +177,7 @@
       "precision": "window",
       "status": "tentative",
       "site": "Launch Complex 39A",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/?format=json",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/",
       "provider": "Launch Library 2",
       "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67"
     },
@@ -189,7 +189,7 @@
       "precision": "window",
       "status": "tentative",
       "site": "Launch Complex 39A Starship Pad",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/edede59d-b2c5-4596-8f5a-78230d7aca4b/?format=json",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/edede59d-b2c5-4596-8f5a-78230d7aca4b/",
       "provider": "Launch Library 2",
       "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b"
     },
@@ -201,7 +201,7 @@
       "precision": "window",
       "status": "tentative",
       "site": "Space Launch Complex 4E",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/3624047e-9891-420b-820f-7db4a7570383/?format=json",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/3624047e-9891-420b-820f-7db4a7570383/",
       "provider": "Launch Library 2",
       "id": "3624047e-9891-420b-820f-7db4a7570383"
     }
@@ -380,6 +380,22 @@
   ],
   "changes": [
     {
+      "date": "2026-12-25",
+      "text": "5 nuove notizie rilevate"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "Lancio aggiornato: Falcon 9 Block 5 | USSF-494 — 2026-12-30T01:20:00Z"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "Lancio aggiornato: Falcon 9 Block 5 | Starlink Group 15-19 — 2027-01-02T17:38:00Z"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "Lancio aggiornato: Falcon 9 Block 5 | NROL-195 — NET 31 Jan 2027, 00:00 UTC"
+    },
+    {
       "date": "2026-12-24",
       "text": "7 nuove notizie rilevate"
     },
@@ -482,22 +498,6 @@
     {
       "date": "2026-12-11",
       "text": "Lancio aggiornato: Falcon 9 Block 5 | Starlink Group 15-19 — 2026-12-22T20:16:00Z"
-    },
-    {
-      "date": "2026-12-10",
-      "text": "4 nuove notizie rilevate"
-    },
-    {
-      "date": "2026-12-10",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | NROL-53 — 2026-12-11T14:00:00Z"
-    },
-    {
-      "date": "2026-12-10",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | USSF-321 — 2026-12-14T00:11:00Z"
-    },
-    {
-      "date": "2026-12-10",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | Amazon Leo (LF-04) — 2026-12-19T08:53:00Z"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
