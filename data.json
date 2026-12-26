@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 12:49 UTC",
+  "updated": "2026-12-26 12:07 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -64,7 +64,7 @@
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
       "vehicle": "Falcon 9 Block 5",
-      "date": "2026-12-26T19:18:00Z",
+      "date": "2026-12-26T20:00:00Z",
       "window": null,
       "precision": "datetime",
       "status": "scheduled",
@@ -170,18 +170,6 @@
       "id": "5276b922-e440-466b-9b19-5851a2d67e75"
     },
     {
-      "name": "Falcon Heavy | Griffin Mission One",
-      "vehicle": "Falcon Heavy",
-      "date": null,
-      "window": "NET 31 Jan 2027, 00:00 UTC",
-      "precision": "window",
-      "status": "tentative",
-      "site": "Launch Complex 39A",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/",
-      "provider": "Launch Library 2",
-      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67"
-    },
-    {
       "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
       "vehicle": "Starship V3",
       "date": null,
@@ -204,6 +192,18 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/3624047e-9891-420b-820f-7db4a7570383/",
       "provider": "Launch Library 2",
       "id": "3624047e-9891-420b-820f-7db4a7570383"
+    },
+    {
+      "name": "Falcon 9 Block 5 | SICRAL 3A",
+      "vehicle": "Falcon 9 Block 5",
+      "date": null,
+      "window": "NET 28 Feb 2027, 00:00 UTC",
+      "precision": "window",
+      "status": "tentative",
+      "site": "Unknown Pad",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2/",
+      "provider": "Launch Library 2",
+      "id": "8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2"
     }
   ],
   "hardware": [
@@ -380,6 +380,14 @@
   ],
   "changes": [
     {
+      "date": "2026-12-26",
+      "text": "5 nuove notizie rilevate"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "Lancio aggiornato: Falcon 9 Block 5 | Starlink Group 15-21 — 2026-12-26T20:00:00Z"
+    },
+    {
       "date": "2026-12-25",
       "text": "5 nuove notizie rilevate"
     },
@@ -490,14 +498,6 @@
     {
       "date": "2026-12-11",
       "text": "1 nuove notizie rilevate"
-    },
-    {
-      "date": "2026-12-11",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | USSF-xxx (\"R-8\") — NET 17 Dec 2026, 02:21 UTC"
-    },
-    {
-      "date": "2026-12-11",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | Starlink Group 15-19 — 2026-12-22T20:16:00Z"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
