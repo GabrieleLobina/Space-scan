@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 12:07 UTC",
+  "updated": "2026-12-27 12:21 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -62,18 +62,6 @@
   ],
   "launches": [
     {
-      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "vehicle": "Falcon 9 Block 5",
-      "date": "2026-12-26T20:00:00Z",
-      "window": null,
-      "precision": "datetime",
-      "status": "scheduled",
-      "site": "Space Launch Complex 4E",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
-      "provider": "Launch Library 2",
-      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7"
-    },
-    {
       "name": "Falcon 9 Block 5 | USSF-494",
       "vehicle": "Falcon 9 Block 5",
       "date": "2026-12-30T01:20:00Z",
@@ -122,18 +110,6 @@
       "id": "602dd99f-c8da-43cb-b984-424ce57a50de"
     },
     {
-      "name": "Falcon 9 Block 5 | Axiom Space Mission 5",
-      "vehicle": "Falcon 9 Block 5",
-      "date": null,
-      "window": "NET 31 Jan 2027, 00:00 UTC",
-      "precision": "window",
-      "status": "tentative",
-      "site": "Space Launch Complex 40",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/de3d5d91-f115-4a86-b923-203a91a08735/",
-      "provider": "Launch Library 2",
-      "id": "de3d5d91-f115-4a86-b923-203a91a08735"
-    },
-    {
       "name": "Falcon 9 Block 5 | NROL-195",
       "vehicle": "Falcon 9 Block 5",
       "date": null,
@@ -144,30 +120,6 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
       "provider": "Launch Library 2",
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49"
-    },
-    {
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer C",
-      "vehicle": "Falcon 9 Block 5",
-      "date": null,
-      "window": "NET 31 Jan 2027, 00:00 UTC",
-      "precision": "window",
-      "status": "tentative",
-      "site": "Unknown Pad",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/542a51bb-2351-48b9-98c5-9db130fb4c29/",
-      "provider": "Launch Library 2",
-      "id": "542a51bb-2351-48b9-98c5-9db130fb4c29"
-    },
-    {
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer F",
-      "vehicle": "Falcon 9 Block 5",
-      "date": null,
-      "window": "NET 31 Jan 2027, 00:00 UTC",
-      "precision": "window",
-      "status": "tentative",
-      "site": "Space Launch Complex 4E",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/5276b922-e440-466b-9b19-5851a2d67e75/",
-      "provider": "Launch Library 2",
-      "id": "5276b922-e440-466b-9b19-5851a2d67e75"
     },
     {
       "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
@@ -182,18 +134,6 @@
       "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b"
     },
     {
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer G",
-      "vehicle": "Falcon 9 Block 5",
-      "date": null,
-      "window": "NET 28 Feb 2027, 00:00 UTC",
-      "precision": "window",
-      "status": "tentative",
-      "site": "Space Launch Complex 4E",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/3624047e-9891-420b-820f-7db4a7570383/",
-      "provider": "Launch Library 2",
-      "id": "3624047e-9891-420b-820f-7db4a7570383"
-    },
-    {
       "name": "Falcon 9 Block 5 | SICRAL 3A",
       "vehicle": "Falcon 9 Block 5",
       "date": null,
@@ -204,6 +144,66 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2/",
       "provider": "Launch Library 2",
       "id": "8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2"
+    },
+    {
+      "name": "Falcon 9 Block 5 | Transporter 19 (Dedicated SSO Rideshare)",
+      "vehicle": "Falcon 9 Block 5",
+      "date": null,
+      "window": "NET 28 Feb 2027, 00:00 UTC",
+      "precision": "window",
+      "status": "tentative",
+      "site": "Space Launch Complex 4E",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/22023c17-c196-4b56-bfd4-7fc5e9db84c0/",
+      "provider": "Launch Library 2",
+      "id": "22023c17-c196-4b56-bfd4-7fc5e9db84c0"
+    },
+    {
+      "name": "Falcon Heavy | Griffin Mission One",
+      "vehicle": "Falcon Heavy",
+      "date": null,
+      "window": "NET 28 Feb 2027, 00:00 UTC",
+      "precision": "window",
+      "status": "tentative",
+      "site": "Launch Complex 39A",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/",
+      "provider": "Launch Library 2",
+      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67"
+    },
+    {
+      "name": "Falcon 9 Block 5 | Crew-14",
+      "vehicle": "Falcon 9 Block 5",
+      "date": null,
+      "window": "NET 31 Mar 2027, 00:00 UTC",
+      "precision": "window",
+      "status": "tentative",
+      "site": "Space Launch Complex 40",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/a5556e79-a01f-48c6-b822-69bbadb4460d/",
+      "provider": "Launch Library 2",
+      "id": "a5556e79-a01f-48c6-b822-69bbadb4460d"
+    },
+    {
+      "name": "Falcon 9 Block 5 | 5x Astranis MicroGEO",
+      "vehicle": "Falcon 9 Block 5",
+      "date": null,
+      "window": "NET 31 Mar 2027, 00:00 UTC",
+      "precision": "window",
+      "status": "tentative",
+      "site": "Unknown Pad",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/9bfa0324-db74-444f-8dc3-1c7d373ca659/",
+      "provider": "Launch Library 2",
+      "id": "9bfa0324-db74-444f-8dc3-1c7d373ca659"
+    },
+    {
+      "name": "Falcon 9 Block 5 | BlueBird 14-16 (Block 2 #9-11)",
+      "vehicle": "Falcon 9 Block 5",
+      "date": null,
+      "window": "NET 31 Mar 2027, 00:00 UTC",
+      "precision": "window",
+      "status": "tentative",
+      "site": "Space Launch Complex 40",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/11b218b1-5e40-4b9d-854e-50320299239d/",
+      "provider": "Launch Library 2",
+      "id": "11b218b1-5e40-4b9d-854e-50320299239d"
     }
   ],
   "hardware": [
@@ -288,6 +288,12 @@
   ],
   "news": [
     {
+      "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
+      "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+      "date": "2026-12-26T16:07:23Z",
+      "source": "Spaceflight Now"
+    },
+    {
       "title": "Humanity now has its first Fully Recoverable Rocket",
       "url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
       "date": "2026-12-23T22:36:15Z",
@@ -370,15 +376,13 @@
       "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
       "date": "2026-12-20T14:24:25Z",
       "source": "Spaceflight Now"
-    },
-    {
-      "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
-      "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-      "date": "2026-12-20T04:17:49Z",
-      "source": "NASASpaceflight"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-27",
+      "text": "6 nuove notizie rilevate"
+    },
     {
       "date": "2026-12-26",
       "text": "5 nuove notizie rilevate"
@@ -494,10 +498,6 @@
     {
       "date": "2026-12-12",
       "text": "Lancio aggiornato: Falcon 9 Block 5 | USSF-491 — 2026-12-17T02:21:00Z"
-    },
-    {
-      "date": "2026-12-11",
-      "text": "1 nuove notizie rilevate"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
