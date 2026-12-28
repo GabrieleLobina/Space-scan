@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 12:21 UTC",
+  "updated": "2026-12-28 15:07 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -288,6 +288,18 @@
   ],
   "news": [
     {
+      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+      "date": "Mon, 28 Dec 2026 05:05:00 +0000",
+      "source": "NASA"
+    },
+    {
+      "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+      "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+      "date": "2026-12-28T04:44:00Z",
+      "source": "NASASpaceflight"
+    },
+    {
       "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
       "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
       "date": "2026-12-26T16:07:23Z",
@@ -364,21 +376,13 @@
       "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
       "date": "2026-12-21T21:27:20Z",
       "source": "NASA"
-    },
-    {
-      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-      "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-      "date": "2026-12-21T19:56:24Z",
-      "source": "NASA"
-    },
-    {
-      "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
-      "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
-      "date": "2026-12-20T14:24:25Z",
-      "source": "Spaceflight Now"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-28",
+      "text": "8 nuove notizie rilevate"
+    },
     {
       "date": "2026-12-27",
       "text": "6 nuove notizie rilevate"
@@ -494,10 +498,6 @@
     {
       "date": "2026-12-13",
       "text": "Lancio aggiornato: Falcon 9 Block 5 | USSF-321 — 2026-12-14T02:10:58Z"
-    },
-    {
-      "date": "2026-12-12",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | USSF-491 — 2026-12-17T02:21:00Z"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
