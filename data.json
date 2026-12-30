@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 14:13 UTC",
+  "updated": "2026-12-30 13:24 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -64,7 +64,7 @@
     {
       "name": "Falcon 9 Block 5 | USSF-494",
       "vehicle": "Falcon 9 Block 5",
-      "date": "2026-12-30T01:28:11Z",
+      "date": "2027-01-04T00:11:00Z",
       "window": null,
       "precision": "datetime",
       "status": "scheduled",
@@ -74,16 +74,16 @@
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799"
     },
     {
-      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "name": "Falcon 9 Block 5 | NROL-159",
       "vehicle": "Falcon 9 Block 5",
-      "date": "2027-01-02T17:38:00Z",
+      "date": "2027-01-12T18:20:00Z",
       "window": null,
       "precision": "datetime",
       "status": "scheduled",
       "site": "Space Launch Complex 4E",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/cde8d0ac-6b26-4da7-8c96-58666b0ab26d/",
       "provider": "Launch Library 2",
-      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc"
+      "id": "cde8d0ac-6b26-4da7-8c96-58666b0ab26d"
     },
     {
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
@@ -120,6 +120,18 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
       "provider": "Launch Library 2",
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49"
+    },
+    {
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "vehicle": "Falcon 9 Block 5",
+      "date": null,
+      "window": "NET 31 Jan 2027, 00:00 UTC",
+      "precision": "window",
+      "status": "tentative",
+      "site": "Space Launch Complex 4E",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/",
+      "provider": "Launch Library 2",
+      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc"
     },
     {
       "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
@@ -192,18 +204,6 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/9bfa0324-db74-444f-8dc3-1c7d373ca659/",
       "provider": "Launch Library 2",
       "id": "9bfa0324-db74-444f-8dc3-1c7d373ca659"
-    },
-    {
-      "name": "Falcon 9 Block 5 | BlueBird 14-16 (Block 2 #9-11)",
-      "vehicle": "Falcon 9 Block 5",
-      "date": null,
-      "window": "NET 31 Mar 2027, 00:00 UTC",
-      "precision": "window",
-      "status": "tentative",
-      "site": "Space Launch Complex 40",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/11b218b1-5e40-4b9d-854e-50320299239d/",
-      "provider": "Launch Library 2",
-      "id": "11b218b1-5e40-4b9d-854e-50320299239d"
     }
   ],
   "hardware": [
@@ -288,6 +288,42 @@
   ],
   "news": [
     {
+      "title": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
+      "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
+      "date": "2026-12-30T07:29:00Z",
+      "source": "European Spaceflight"
+    },
+    {
+      "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+      "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+      "date": "2026-12-29T22:41:56Z",
+      "source": "NASASpaceflight"
+    },
+    {
+      "title": "SLS for Artemis III Heads to Pad for Testing",
+      "url": "https://www.spacescout.info/2026/12/sls-for-artemis-iii-heads-to-pad-for-testing/",
+      "date": "2026-12-29T18:21:04Z",
+      "source": "Space Scout"
+    },
+    {
+      "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+      "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+      "date": "2026-12-29T17:56:06Z",
+      "source": "Spaceflight Now"
+    },
+    {
+      "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
+      "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
+      "date": "2026-12-29T17:03:20Z",
+      "source": "NASASpaceflight"
+    },
+    {
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "date": "2026-12-29T15:23:02Z",
+      "source": "NASA"
+    },
+    {
       "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
       "date": "Tue, 29 Dec 2026 05:05:00 +0000",
@@ -340,45 +376,21 @@
       "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
       "date": "2026-12-23T15:34:47Z",
       "source": "Arstechnica"
-    },
-    {
-      "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
-      "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
-      "date": "2026-12-22T23:26:38Z",
-      "source": "Spaceflight Now"
-    },
-    {
-      "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
-      "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
-      "date": "2026-12-22T22:59:33Z",
-      "source": "NASASpaceflight"
-    },
-    {
-      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-      "date": "2026-12-22T22:28:49Z",
-      "source": "NASA"
-    },
-    {
-      "title": "Starship Demonstrates Full Reusability on Flight 16",
-      "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
-      "date": "2026-12-22T21:09:42Z",
-      "source": "SpacePolicyOnline.com"
-    },
-    {
-      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-      "date": "2026-12-22T20:29:55Z",
-      "source": "NASA"
-    },
-    {
-      "title": "Starship Flight 16 Lifts Off, Booster Returns for a Catch",
-      "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/",
-      "date": "2026-12-21T22:43:02Z",
-      "source": "SpacePolicyOnline.com"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-30",
+      "text": "12 nuove notizie rilevate"
+    },
+    {
+      "date": "2026-12-30",
+      "text": "Lancio aggiornato: Falcon 9 Block 5 | USSF-494 — 2027-01-04T00:11:00Z"
+    },
+    {
+      "date": "2026-12-30",
+      "text": "Lancio aggiornato: Falcon 9 Block 5 | Starlink Group 15-19 — NET 31 Jan 2027, 00:00 UTC"
+    },
     {
       "date": "2026-12-29",
       "text": "8 nuove notizie rilevate"
@@ -486,18 +498,6 @@
     {
       "date": "2026-12-16",
       "text": "3 nuove notizie rilevate"
-    },
-    {
-      "date": "2026-12-16",
-      "text": "Lancio aggiornato: Starship | Starlink Group 31-3 (Starship Flight 16) — 20 Dec 2026, 21:00–22:15 UTC (finestra, non orario esatto)"
-    },
-    {
-      "date": "2026-12-14",
-      "text": "9 nuove notizie rilevate"
-    },
-    {
-      "date": "2026-12-14",
-      "text": "Lancio aggiornato: Starship | Starlink Group 31-3 (Starship Flight 16) — NET 20 Dec 2026, 21:00 UTC"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
