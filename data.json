@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 13:24 UTC",
+  "updated": "2026-12-31 13:40 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -62,9 +62,21 @@
   ],
   "launches": [
     {
+      "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+      "vehicle": "Falcon 9 Block 5",
+      "date": null,
+      "window": "NET 07 Jan 2027, 23:49 UTC",
+      "precision": "window",
+      "status": "tentative",
+      "site": "Space Launch Complex 40",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/",
+      "provider": "Launch Library 2",
+      "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee"
+    },
+    {
       "name": "Falcon 9 Block 5 | USSF-494",
       "vehicle": "Falcon 9 Block 5",
-      "date": "2027-01-04T00:11:00Z",
+      "date": "2027-01-08T23:02:00Z",
       "window": null,
       "precision": "datetime",
       "status": "scheduled",
@@ -72,6 +84,18 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/0825dab9-0f0f-4855-818e-3e88038d5799/",
       "provider": "Launch Library 2",
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799"
+    },
+    {
+      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-10\")",
+      "vehicle": "Falcon 9 Block 5",
+      "date": null,
+      "window": "NET 10 Jan 2027, 02:45 UTC",
+      "precision": "window",
+      "status": "tentative",
+      "site": "Space Launch Complex 4E",
+      "source": "https://ll.thespacedevs.com/2.2.0/launch/5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb/",
+      "provider": "Launch Library 2",
+      "id": "5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb"
     },
     {
       "name": "Falcon 9 Block 5 | NROL-159",
@@ -84,18 +108,6 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/cde8d0ac-6b26-4da7-8c96-58666b0ab26d/",
       "provider": "Launch Library 2",
       "id": "cde8d0ac-6b26-4da7-8c96-58666b0ab26d"
-    },
-    {
-      "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
-      "vehicle": "Falcon 9 Block 5",
-      "date": null,
-      "window": "NET 31 Jan 2027, 00:00 UTC",
-      "precision": "window",
-      "status": "tentative",
-      "site": "Space Launch Complex 40",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/",
-      "provider": "Launch Library 2",
-      "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee"
     },
     {
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-06)",
@@ -192,18 +204,6 @@
       "source": "https://ll.thespacedevs.com/2.2.0/launch/a5556e79-a01f-48c6-b822-69bbadb4460d/",
       "provider": "Launch Library 2",
       "id": "a5556e79-a01f-48c6-b822-69bbadb4460d"
-    },
-    {
-      "name": "Falcon 9 Block 5 | 5x Astranis MicroGEO",
-      "vehicle": "Falcon 9 Block 5",
-      "date": null,
-      "window": "NET 31 Mar 2027, 00:00 UTC",
-      "precision": "window",
-      "status": "tentative",
-      "site": "Unknown Pad",
-      "source": "https://ll.thespacedevs.com/2.2.0/launch/9bfa0324-db74-444f-8dc3-1c7d373ca659/",
-      "provider": "Launch Library 2",
-      "id": "9bfa0324-db74-444f-8dc3-1c7d373ca659"
     }
   ],
   "hardware": [
@@ -288,6 +288,18 @@
   ],
   "news": [
     {
+      "title": "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through",
+      "url": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/",
+      "date": "2026-12-31T06:00:24Z",
+      "source": "European Spaceflight"
+    },
+    {
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "date": "2026-12-30T19:21:39Z",
+      "source": "NASA"
+    },
+    {
       "title": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
       "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
       "date": "2026-12-30T07:29:00Z",
@@ -324,21 +336,9 @@
       "source": "NASA"
     },
     {
-      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-      "date": "Tue, 29 Dec 2026 05:05:00 +0000",
-      "source": "NASA"
-    },
-    {
       "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
       "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
       "date": "2026-12-28T20:58:44Z",
-      "source": "NASA"
-    },
-    {
-      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-      "date": "Mon, 28 Dec 2026 05:05:00 +0000",
       "source": "NASA"
     },
     {
@@ -379,6 +379,18 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-31",
+      "text": "14 nuove notizie rilevate"
+    },
+    {
+      "date": "2026-12-31",
+      "text": "Lancio aggiornato: Falcon 9 Block 5 | Amazon Leo (LF-05) — NET 07 Jan 2027, 23:49 UTC"
+    },
+    {
+      "date": "2026-12-31",
+      "text": "Lancio aggiornato: Falcon 9 Block 5 | USSF-494 — 2027-01-08T23:02:00Z"
+    },
     {
       "date": "2026-12-30",
       "text": "12 nuove notizie rilevate"
@@ -486,18 +498,6 @@
     {
       "date": "2026-12-18",
       "text": "2 nuove notizie rilevate"
-    },
-    {
-      "date": "2026-12-18",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | Starlink Group 15-21 — 2026-12-20T20:45:00Z"
-    },
-    {
-      "date": "2026-12-16",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | USSF-491 — 2026-12-17T02:25:37Z"
-    },
-    {
-      "date": "2026-12-16",
-      "text": "3 nuove notizie rilevate"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
