@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 13:40 UTC",
+  "updated": "2027-01-01 14:11 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -64,10 +64,10 @@
     {
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
       "vehicle": "Falcon 9 Block 5",
-      "date": null,
-      "window": "NET 07 Jan 2027, 23:49 UTC",
-      "precision": "window",
-      "status": "tentative",
+      "date": "2027-01-07T23:59:00Z",
+      "window": null,
+      "precision": "datetime",
+      "status": "scheduled",
       "site": "Space Launch Complex 40",
       "source": "https://ll.thespacedevs.com/2.2.0/launch/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/",
       "provider": "Launch Library 2",
@@ -288,6 +288,12 @@
   ],
   "news": [
     {
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+      "date": "2026-12-31T15:38:20Z",
+      "source": "NASA"
+    },
+    {
       "title": "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through",
       "url": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/",
       "date": "2026-12-31T06:00:24Z",
@@ -370,15 +376,17 @@
       "url": "https://www.spacescout.info/2026/12/starship-achieves-primary-goal-with-first-fully-recovered-flight/",
       "date": "2026-12-23T19:01:10Z",
       "source": "Space Scout"
-    },
-    {
-      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "date": "2026-12-23T15:34:47Z",
-      "source": "Arstechnica"
     }
   ],
   "changes": [
+    {
+      "date": "2027-01-01",
+      "text": "12 nuove notizie rilevate"
+    },
+    {
+      "date": "2027-01-01",
+      "text": "Lancio aggiornato: Falcon 9 Block 5 | Amazon Leo (LF-05) — 2027-01-07T23:59:00Z"
+    },
     {
       "date": "2026-12-31",
       "text": "14 nuove notizie rilevate"
@@ -490,14 +498,6 @@
     {
       "date": "2026-12-19",
       "text": "Lancio aggiornato: Falcon 9 Block 5 | Amazon Leo (LF-04) — 2026-12-19T11:18:00Z"
-    },
-    {
-      "date": "2026-12-19",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | Starlink Group 15-19 — 2026-12-23T20:02:00Z"
-    },
-    {
-      "date": "2026-12-18",
-      "text": "2 nuove notizie rilevate"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
