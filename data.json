@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 14:11 UTC",
+  "updated": "2027-01-02 12:48 UTC",
   "artemis": [
     {
       "date": "2026-04-01",
@@ -380,6 +380,10 @@
   ],
   "changes": [
     {
+      "date": "2027-01-02",
+      "text": "12 nuove notizie rilevate"
+    },
+    {
       "date": "2027-01-01",
       "text": "12 nuove notizie rilevate"
     },
@@ -494,10 +498,6 @@
     {
       "date": "2026-12-19",
       "text": "3 nuove notizie rilevate"
-    },
-    {
-      "date": "2026-12-19",
-      "text": "Lancio aggiornato: Falcon 9 Block 5 | Amazon Leo (LF-04) — 2026-12-19T11:18:00Z"
     }
   ],
   "note": "I lanci sono sincronizzati da Launch Library 2. Roadmap e milestone hardware sono schede editoriali verificate su fonti NASA/SpaceX, non telemetria live. Le foto sono d'archivio e i concept HLS non sono fotografie del veicolo operativo."
